@@ -46,7 +46,7 @@
           <option name="goals">
             <list>
               <option value="wrapper:wrapper" />
-              <option value="-Dmaven=3.10.2" />
+              <option value="-Dmaven=3.10.3" />
             </list>
           </option>
           <option name="multimoduleDir" />
